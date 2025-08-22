@@ -1,1 +1,6 @@
 Projeto de automação de análise e transformações de dados de saída de análises computacionais de CFD de baixa fidelidade. 
+Ferramentas utilizadas
+- Pandas
+- Gemini API
+- OpenVSP (CFD)
+- FlighStream (CFD)
